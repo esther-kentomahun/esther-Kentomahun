@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+I'm Kentomahun Esther, a frontend developer, microbiologist and web3 enthusiast
 <!--
 **esther-kentomahun/esther-Kentomahun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
